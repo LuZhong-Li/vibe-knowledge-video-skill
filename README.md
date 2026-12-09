@@ -7,6 +7,7 @@
 > 分支 A 的每一条硬约束、每一个坑，都来自一次真实交付：
 > **《控制错觉》**（1920×1080 / 30fps / 123.500s / 无人声 / 已发布抖音）。
 > 完整样例见 [`examples/control-illusion/`](examples/control-illusion/)。分支总览与路由判据见 [SKILL.md](SKILL.md) 与 **§27**。
+> 在线试用：无需先配置本地渲染环境，可直接[带文案在线起一屏 HTML 动画原型](https://socialistic.ai/zh/skill/vibe-knowledge-video-skill-09dcc4?utm_source=github&utm_medium=readme&utm_campaign=20261204-vibe-knowledge-explainer&utm_content=hyperlink)（覆盖 16:9 横屏与 9:16 竖屏模板）。
 
 ---
 
